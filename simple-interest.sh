@@ -4,7 +4,7 @@
 
 # Author: Upkar Lidder (IBM)
 # Additional Authors:
-# TEN_GITHUB
+# Catmemeo3906
 
 # Input:
 # p, principal amount
